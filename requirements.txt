@@ -1,0 +1,16 @@
+accelerate
+bitsandbytes
+datasets
+imageio-ffmpeg
+numpy
+pandas
+peft
+Pillow
+scikit-learn
+sentencepiece
+torch
+torchaudio
+tqdm
+transformers
+trl
+scipy
